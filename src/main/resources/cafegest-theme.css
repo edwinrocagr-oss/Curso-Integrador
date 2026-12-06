@@ -89,3 +89,11 @@
 .list-cell:filled:selected { -fx-background-color: #dcece2; }
 .separator .line { -fx-border-color: #e4e9e4; }
 .scroll-bar .thumb { -fx-background-color: #c6d7ca; -fx-background-radius: 8; }
+/* CaféGest 2.1 · punto de venta */
+.payment-option { -fx-background-color:#f5f6f3; -fx-border-color:#dce4dc; -fx-border-radius:10; -fx-background-radius:10; -fx-font-weight:bold; -fx-cursor:hand; -fx-text-fill:#345747; }
+.payment-option:selected { -fx-background-color:#e1efe5; -fx-border-color:#24664d; -fx-border-width:2; }
+.payment-yape:selected { -fx-background-color:#f1e4f7; -fx-border-color:#743795; -fx-text-fill:#743795; }
+.payment-plin:selected { -fx-background-color:#e0f6f6; -fx-border-color:#087d83; -fx-text-fill:#087d83; }
+.payment-tarjeta:selected { -fx-background-color:#e8eef8; -fx-border-color:#446a9d; -fx-text-fill:#345a8c; }
+.status-open { -fx-background-color:#e1efe5; -fx-background-radius:20; -fx-padding:8 14; -fx-text-fill:#24664d; -fx-font-weight:bold; }
+.status-closed { -fx-background-color:#f7e6df; -fx-background-radius:20; -fx-padding:8 14; -fx-text-fill:#a34b32; -fx-font-weight:bold; }
